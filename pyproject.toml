@@ -1,0 +1,10 @@
+[project]
+name = "detailops"
+version = "0.1.0"
+description = "Backend API for managing automotive detailing businesses."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.168.4",
+    "uvicorn>=0.58.0",
+]
