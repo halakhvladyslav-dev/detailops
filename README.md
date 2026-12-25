@@ -27,6 +27,9 @@ uv run uvicorn main:app --reload
 
 ## API Endpoints
 
-| Method | Path      | Description  |
-|--------|-----------|--------------|
-| GET    | `/health` | Health check |
+| Method | Path                     | Description                |
+|--------|--------------------------|----------------------------|
+| GET    | `/health`                | Health check               |
+| GET    | `/services`              | Retrieve all services      |
+| GET    | `/services/{service_id}` | Retrieve a service by ID   |
+
